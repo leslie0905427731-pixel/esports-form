@@ -174,3 +174,9 @@ input[type="number"] {
   -moz-appearance: textfield;
   appearance: textfield;
 }
+/* 避免驗證時的綠色打勾遮住 +886 */
+.was-validated .country-code-select:valid,
+.country-code-select.is-valid {
+  background-image: var(--bs-form-select-bg-img);
+  padding-right: 1.75rem;
+}

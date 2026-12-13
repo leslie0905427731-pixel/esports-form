@@ -146,7 +146,7 @@ document.addEventListener("DOMContentLoaded", () => {
       });
 
       document.getElementById("summaryContent").innerHTML = `
-        <p class="mb-2"><strong>賽事名稱：</strong>待定</p>
+        <p class="mb-2"><strong>賽事名稱：</strong>MRT傳說對決線上挑戰賽</p>
         <p class="mb-2"><strong>遊戲暱稱：</strong>${payload.gameNickname}</p>
         <p class="mb-2"><strong>遊戲UID：</strong>${payload.gameUid}</p>
         <p class="mb-2"><strong>遊戲排位：</strong>${payload.gameRank}</p>
